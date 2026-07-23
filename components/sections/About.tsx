@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import aboutPic from "@/public/images/about.png";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
@@ -77,7 +78,7 @@ export default function About() {
       <div className="grid grid-cols-1 md:grid-cols-[.85fr_1.15fr] gap-[60px] md:gap-[6vw] items-center">
         <div className="relative rounded-[22px] overflow-hidden aspect-[4/5] border border-[var(--line)] reveal opacity-0 translate-y-[36px]">
           <Image
-            src="/images/about.png"
+            src={aboutPic}
             alt="Nishanth R"
             fill
             className="object-cover grayscale-[0.15] contrast-[1.05]"

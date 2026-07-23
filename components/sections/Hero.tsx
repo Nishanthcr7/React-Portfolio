@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import profilePic from "@/public/images/profile.png";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import MagneticButton from "../ui/MagneticButton";
@@ -103,7 +104,7 @@ export default function Hero() {
 
       <div className="absolute top-[16%] right-[6vw] w-[min(15vw,170px)] h-[min(15vw,170px)] z-[1] rounded-full overflow-hidden border border-[var(--line-2)] hidden md:block">
         <Image
-          src="/images/profile.png"
+          src={profilePic}
           alt="Nishanth R"
           fill
           className="object-cover grayscale-[0.1] contrast-[1.05]"
