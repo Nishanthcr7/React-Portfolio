@@ -1,8 +1,8 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Image from "next/image";
 import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { PROJECTS } from "@/lib/data";
 import Tag from "../ui/Tag";
@@ -62,21 +62,29 @@ export default function Projects() {
                 <span className="muted">a second look.</span>
               </h2>
               <p className="section-sub">
-                Scroll to explore — three builds spanning e‑commerce, real‑time
-                data and personal branding.
+                Scroll to explore — three builds spanning real-time data, smart
+                meal planning and interactive play.
               </p>
             </div>
 
             {PROJECTS.map((p, i) => (
-              <div
-                key={i}
+              <article
+                key={p.title}
                 className="w-[84vw] md:w-[52vw] flex-none mr-[4vw] h-[78%] self-center border border-[var(--line)] rounded-[22px] relative overflow-hidden bg-[linear-gradient(160deg,rgba(255,255,255,0.045),rgba(255,255,255,0.01))] backdrop-blur-[6px] flex flex-col group"
               >
-                <div className="relative flex-1 overflow-hidden flex items-center justify-center before:content-[''] before:absolute before:inset-0 before:opacity-50">
+                <div className="relative flex-1 min-h-0 overflow-hidden bg-[radial-gradient(circle_at_center,rgba(59,108,255,.13),transparent_62%),var(--bg-2)] p-[12px]">
+                  <Image
+                    src={p.image}
+                    alt={`${p.title} preview`}
+                    fill
+                    sizes="(max-width: 768px) 84vw, 52vw"
+                    className="object-contain"
+                  />
+                  <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_48%,rgba(5,5,5,.36))]" />
                   <span className="absolute top-[24px] left-[26px] text-[12px] text-[var(--ink-faint)] tracking-[.1em]">
                     0{i + 1} / 0{PROJECTS.length}
                   </span>
-                  <span className="font-[var(--font-display)] font-extrabold text-[min(9vw,110px)] tracking-[-.03em] text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,.16)] transition-transform duration-[600ms] ease-[var(--ease)] group-hover:scale-[1.06] group-hover:-rotate-1">
+                  <span className="absolute right-[26px] bottom-[18px] font-[var(--font-display)] font-extrabold text-[min(7vw,82px)] tracking-[-.03em] text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,.3)] opacity-70 transition-transform duration-[600ms] ease-[var(--ease)] group-hover:scale-[1.06] group-hover:-rotate-1">
                     {p.glyph}
                   </span>
                 </div>
@@ -109,7 +117,7 @@ export default function Projects() {
                     </button>
                   </div>
                 </div>
-              </div>
+              </article>
             ))}
 
             {/* Trailing spacer */}

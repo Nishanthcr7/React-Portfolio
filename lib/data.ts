@@ -15,15 +15,15 @@ export const EXPERIENCES = [
         desc: "Social dating platform with profile creation and content posting; role-based workflows for clients and providers; admin dashboard for user management, content moderation and analytics; Redis integrated for faster profile retrieval and scalability.",
       },
       {
-        name: "BestERP System",
-        desc: "Modules for managing leads, invoices, contacts and companies, with dashboards for key metrics like monthly active users and lead statistics, built using React and Redux.",
+        name: "Revisit Care — Pet Clinic Management",
+        desc: "Built a pet-care clinic application using React, TypeScript and Node.js. Developed admin tools for staff and role management, staff workflows for pets, owners and bookings, and an OpenAI voice agent to answer incoming calls and place reminders.",
       },
       {
         name: "Rigel Track — Cab Booking Application",
         desc: "Contributed to frontend and backend, implementing booking workflows, real-time updates and user management features.",
       },
     ],
-    tech: ["React", "TypeScript", "Node.js", "Express", "Redis", "Redux"],
+    tech: ["React", "TypeScript", "Node.js", "Express", "Redis", "Redux", "OpenAI"],
   },
   {
     year: "Feb 2024 — Nov 2024",
@@ -41,22 +41,25 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
   {
-    title: "E-Commerce Website",
-    glyph: "01",
-    desc: "A fully functional e-commerce website with product listing, shopping cart and user authentication.",
-    tech: ["HTML", "CSS", "JavaScript", "MySQL"],
-  },
-  {
     title: "Weather App",
-    glyph: "02",
+    glyph: "01",
+    image: "/images/project-weather.png",
     desc: "Realtime weather forecast application — search any location and view live forecasts at a glance.",
-    tech: ["HTML", "CSS", "React"],
+    tech: ["React", "JavaScript", "Weather API", "CSS"],
   },
   {
-    title: "Portfolio Website",
+    title: "Fridge to Meal",
+    glyph: "02",
+    image: "/images/project-fridge-to-meal.png",
+    desc: "A smart meal planner that turns the ingredients in your fridge into practical recipe ideas.",
+    tech: ["React", "Node.js", "Express", "MongoDB"],
+  },
+  {
+    title: "Chess App",
     glyph: "03",
-    desc: "A personal portfolio website showcasing projects, skills and contact information — the predecessor to this one.",
-    tech: ["HTML", "CSS", "JavaScript", "React", "Git"],
+    image: "/images/project-chess.png",
+    desc: "An interactive online chess experience with a focused board, move history and game-ready controls.",
+    tech: ["React", "TypeScript", "Node.js", "Socket.io"],
   },
 ];
 
@@ -64,6 +67,7 @@ export const SKILLS = [
   { name: "React", cat: "Frontend", level: 92 },
   { name: "Next.js", cat: "Frontend", level: 88 },
   { name: "TypeScript", cat: "Frontend", level: 85 },
+  { name: "Python", cat: "Language", level: 75 },
   { name: "Tailwind CSS", cat: "Frontend", level: 90 },
   { name: "Material UI", cat: "Frontend", level: 80 },
   { name: "Node.js", cat: "Backend", level: 90 },
@@ -79,6 +83,7 @@ export const TECH_STACK = [
   { name: "React", cat: "Frontend", icon: "⚛" },
   { name: "Next.js", cat: "Frontend", icon: "▲" },
   { name: "TypeScript", cat: "Language", icon: "TS" },
+  { name: "Python", cat: "Language", icon: "Py" },
   { name: "Tailwind CSS", cat: "Styling", icon: "~" },
   { name: "Material UI", cat: "Styling", icon: "◐" },
   { name: "Node.js", cat: "Backend", icon: "⬡" },

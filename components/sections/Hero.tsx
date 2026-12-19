@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import profilePic from "@/public/images/profile.png";
+import profilePic from "@/public/images/hero-portrait.jpg";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import MagneticButton from "../ui/MagneticButton";
@@ -102,16 +102,16 @@ export default function Hero() {
 
       <div className="absolute w-[60vw] h-[60vw] max-w-[900px] max-h-[900px] rounded-full bg-[radial-gradient(circle,rgba(59,108,255,.22),rgba(138,92,246,.10)_45%,transparent_70%)] top-[-10%] left-1/2 -translate-x-1/2 blur-[10px] z-0 pointer-events-none" />
 
-      <div className="absolute top-[16%] right-[6vw] w-[min(15vw,170px)] h-[min(15vw,170px)] z-[1] rounded-full overflow-hidden border border-[var(--line-2)] hidden md:block">
+      {/* <div className="absolute top-[13%] right-[6vw] w-[min(18vw,220px)] h-[min(22vw,280px)] z-[1] rounded-[36%] overflow-hidden border border-[var(--line-2)] hidden md:block shadow-[0_20px_60px_rgba(59,108,255,.16)]">
         <Image
           src={profilePic}
           alt="Nishanth R"
           fill
-          className="object-cover grayscale-[0.1] contrast-[1.05]"
+          className="object-cover object-[50%_30%] grayscale-[0.05] contrast-[1.05]"
           priority
         />
-        <div className="absolute inset-[-14px] rounded-full -z-10 bg-[conic-gradient(from_0deg,var(--color-blue),var(--color-purple),var(--color-cyan),var(--color-blue))] blur-[18px] opacity-55 animate-[spinglow_6s_linear_infinite]" />
-      </div>
+        <div className="absolute inset-[-14px] rounded-[36%] -z-10 bg-[conic-gradient(from_0deg,var(--color-blue),var(--color-purple),var(--color-cyan),var(--color-blue))] blur-[18px] opacity-55 animate-[spinglow_6s_linear_infinite]" />
+      </div> */}
 
       <div className="relative z-[2] pt-[120px]">
         <div className="hero-kicker text-[13px] tracking-[.25em] uppercase text-[var(--ink-faint)] flex items-center gap-[10px] mb-[26px] overflow-hidden">

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import aboutPic from "@/public/images/about.png";
+import aboutPic from "@/public/images/about-portrait.jpg";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
@@ -81,7 +81,7 @@ export default function About() {
             src={aboutPic}
             alt="Nishanth R"
             fill
-            className="object-cover grayscale-[0.15] contrast-[1.05]"
+            className="object-cover object-[50%_58%] grayscale-[0.15] contrast-[1.05]"
           />
           <div className="absolute inset-0 mix-blend-overlay bg-[linear-gradient(160deg,rgba(59,108,255,.16),transparent_40%,rgba(138,92,246,.14))]" />
           <div
