@@ -1,3 +1,7 @@
+import projectWeatherImg from "@/public/images/project-weather.png";
+import projectFridgeToMealImg from "@/public/images/project-fridge-to-meal.png";
+import projectChessImg from "@/public/images/project-chess.png";
+
 export const EXPERIENCES = [
   {
     year: "Dec 2024 — Present",
@@ -43,21 +47,21 @@ export const PROJECTS = [
   {
     title: "Weather App",
     glyph: "01",
-    image: "/images/project-weather.png",
+    image: projectWeatherImg,
     desc: "Realtime weather forecast application — search any location and view live forecasts at a glance.",
     tech: ["React", "JavaScript", "Weather API", "CSS"],
   },
   {
     title: "Fridge to Meal",
     glyph: "02",
-    image: "/images/project-fridge-to-meal.png",
+    image: projectFridgeToMealImg,
     desc: "A smart meal planner that turns the ingredients in your fridge into practical recipe ideas.",
     tech: ["React", "Node.js", "Express", "MongoDB"],
   },
   {
     title: "Chess App",
     glyph: "03",
-    image: "/images/project-chess.png",
+    image: projectChessImg,
     desc: "An interactive online chess experience with a focused board, move history and game-ready controls.",
     tech: ["React", "TypeScript", "Node.js", "Socket.io"],
   },
