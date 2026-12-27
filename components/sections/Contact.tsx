@@ -29,7 +29,7 @@ export default function Contact() {
             href="tel:+918220713745"
             className="text-[var(--ink-dim)] font-light text-[20px] hover:text-[var(--ink)] transition-colors"
           >
-            +91 822 071 3745
+            +91 63690 06246
           </a>
         </div>
       </div>

@@ -29,7 +29,7 @@ export default function Home() {
           <Skills />
           <TechStack />
           <Achievements />
-          <GithubStats />
+          {/* <GithubStats /> */}
           <Contact />
         </main>
       )}
