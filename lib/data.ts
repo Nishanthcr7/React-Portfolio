@@ -95,4 +95,6 @@ export const TECH_STACK = [
   { name: "PostgreSQL", cat: "Database", icon: "⛁" },
   { name: "MongoDB", cat: "Database", icon: "🍃" },
   { name: "Redis", cat: "Database", icon: "◆" },
+  { name: "GraphQL", cat: "API", icon: "GQL" },
+  { name: "Drizzle ORM", cat: "Database", icon: "ORM" },
 ];
